@@ -1,0 +1,16 @@
+==================================================
+TELECOM NETWORK PERFORMANCE EXECUTIVE SUMMARY
+==================================================
+Total Unique Locations/Sectors Analyzed: 45036
+
+COHORT BREAKDOWN:
+- Critical / Poor Experience: 30236 sectors (67.14%)
+- Standard User Experience: 14705 sectors
+- Elite User Experience: 95 sectors
+
+KEY INSIGHTS & RECOMMENDATIONS:
+1. INFRASTRUCTURE ALARM: Approximately 67.1% of network locations are operating under critical conditions (either Latency > 150ms or Throughput < 10,000 kbps).
+2. HARDWARE UPGRADE PRIORITIZATION: Cell towers serving the top 10 critical locations identified in the console require immediate hardware inspection or spectrum reallocation.
+3. DATA FLOW HEALTH: Low correlation between raw retransmissions and throughput suggests overall cell site congestion or distance-based attenuation rather than corrupt packet handling.
+==================================================
+Report Generated Successfully.
